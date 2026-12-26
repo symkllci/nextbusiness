@@ -135,6 +135,6 @@ NextBusiness, NextBusiness ekibine ait bir üründür. Kaynak kod, kullanıcı b
 
 **Şeyma Kelleci** · Full Stack Developer
 
-[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci) · [Medium](https://medium.com/@seyma.kelleciii) · [Instagram](https://www.instagram.com/sheymacodding/)
+[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/seymakelleci) · [GitHub](https://github.com/symkllci) · [Medium](https://medium.com/@seyma.kelleciii) · [Instagram](https://www.instagram.com/sheymacodding/)
 
 </div>
