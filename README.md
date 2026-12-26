@@ -28,7 +28,11 @@ NextBusiness, iş dünyası, girişimcilik ve tekstil sektörünün günlük gü
 
 Proje **üç kişilik bir ekip** tarafından geliştiriliyor: API ve veri hattı, web sitesi ve mobil uygulama ayrı parçalar halinde, ortak bir API sözleşmesi üzerinden birlikte çalışıyor. Ben **sitenin frontend'ini** ve **API entegrasyonunu** geliştiriyorum; siteyi Ekim 2026'da boş bir Next.js projesinden başlayarak bugünkü hâline getirdim.
 
-<!-- Ekran görüntüsü: ana sayfa -->
+## Ekran görüntüleri
+
+![NextBusiness ana sayfası](home.png)
+
+![Bültenler sayfası](bultenler.png)
 
 ## Sitede neler var
 
@@ -129,6 +133,8 @@ NextBusiness, NextBusiness ekibine ait bir üründür. Kaynak kod, kullanıcı b
 
 <div align="center">
 
-**Şeyma Kelleci** · [GitHub](https://github.com/symkllci)
+**Şeyma Kelleci** · Full Stack Developer
+
+[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci) · [Medium](https://medium.com/@seyma.kelleciii) · [Instagram](https://www.instagram.com/sheymacodding/)
 
 </div>
