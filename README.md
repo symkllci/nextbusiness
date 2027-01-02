@@ -24,7 +24,7 @@
 
 ## Proje hakkında
 
-NextBusiness, iş dünyası, girişimcilik ve tekstil sektörünün günlük gündemini **sesli bültenler** ve kısa haberlerle sunan bir dijital dergi. Okur her sabah bülteni sitede dinleyebiliyor, haberleri okuyabiliyor ya da e-postayla alabiliyor.
+NextBusiness, iş dünyası, girişimcilik ve tekstil sektörünün günlük gündemini **sesli bülten ve iş haberleri** olarak sunan bir site. Okur her sabah bülteni sitede dinleyebiliyor, haberleri okuyabiliyor ya da e-postayla alabiliyor.
 
 Proje **üç kişilik bir ekip** tarafından geliştiriliyor: API ve veri hattı, web sitesi ve mobil uygulama ayrı parçalar halinde, ortak bir API sözleşmesi üzerinden birlikte çalışıyor. Ben **sitenin frontend'ini** ve **API entegrasyonunu** geliştiriyorum; siteyi Ekim 2026'da boş bir Next.js projesinden başlayarak bugünkü hâline getirdim.
 
